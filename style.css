@@ -1,0 +1,46 @@
+body{
+    background-color: black;
+    color: white;
+    padding: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+ h1 {
+      font-size: 48px;
+      margin-bottom: 10px;
+    }
+
+ #countText {
+      font-size: 20px;
+      margin-bottom: 10px;
+}
+
+ hr {
+      width: 300px;
+      margin-left: 0;
+      margin-bottom: 20px;
+}
+
+.buttons {
+      display: flex;
+      gap: 20px;
+}
+
+ button {
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      border: none;
+}
+
+ #clear {
+      background-color: black;
+      color: white;
+      border: 1px solid white;
+}
+
+#error {
+      color: red;
+      margin-top: 15px;
+      display: none;
+}
